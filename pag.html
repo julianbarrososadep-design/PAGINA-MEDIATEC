@@ -1,248 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="pagi.css">
-  <style>
-    body {
-      scroll-behavior: smooth; 
-    }
-
-    .nunito {
-      font-family: "Nunito", sans-serif;
-    }
-
-    .nunito h1 {
-      font-weight: 500; 
-      font-size: 30px;  
-    }
-
-    .nunito span {
-      font-weight: 800; 
-      font-size: 50px;
-      display: block;
-      margin-top: 10px;
-    }
-
-    section {
-      padding: 60px 20px;
-      min-height: 300px; 
-    }
-  </style>
+<meta charset="UTF-8">
+<title>LabHidro Dashboard</title>
+<link rel="stylesheet" href="pagi.css">
 </head>
+
 <body>
-  
-  <div class="main-section nunito">
-    <div class="overlay text-center">
-      <h1 class="title-3 ver-ali">Bienvenidos</h1>
-      <span class="text-center title-2">
-        Conservar y transformar con la tecnología para fortalecer la vida
-      </span>
-    </div>
-  </div>
-<div class="menu"> 
-  <a href="#semillas-actuales">Semillas actuales</a> 
-  <a href="#cuidados">Cuidados</a> 
-  <a href="#cultivo hidroponico">cultivos hidroponico</a> 
-  <a href="#quienes somos">quienes somos</a> 
-</div>
 
-  <section id="semillas-actuales" class="text-center main-a">
-    <h2 class="titulo-seccion">Semillas actuales</h2>
-  <div class="caja-grande">
+<header>
+  <h2>LabHidro</h2>
+  <nav>
+    <h2 class="central">Inicio</h2>
+    
+  </nav>
+</header>
 
-
-
-    <div class="grid-semillas">
-      <div class="semilla">Pimentón</div>
-      <div class="semilla">Rábano</div>
-      <div class="semilla">Tomate</div>
-      <div class="semilla">Cebolla</div>
-      <div class="semilla">Lechuga</div>
-      <div class="semilla">Cilantro</div>
-      <div class="semilla">Calabacín</div>
-      <div class="semilla">Manzanilla</div>
-      <div class="semilla">Remolacha</div>
-      <div class="semilla">Uchuva</div>
-    </div>
-  </div>
+<section class="hero">
+  <h1>Conservar y transformar con la tecnología para <span class="verde">fortalecer la vida</span></h1>
+  <p>Panel de control para cultivos hidropónicos escolares</p>
 </section>
 
-<section id="cuidados" class="text-center main-a">
-  <h2 class="titulo-seccion">Cuidados de las plantas</h2> 
-  <div class="grid-cajas">
+<section class="inventario">
 
+<div class="cards">
 
-    <div class="caja">
-      <h3>Pimentón</h3>
-      <p>Luz: Mucho sol (6 a 8 h diarias).
-iego: Constante, sin encharcar (2 o 3 veces por semana).
+<div class="card">
+<h3>Pimentón</h3>
 
-Suelo: Suelto, con buen drenaje y rico en materia orgánica.
-
-Mantenimiento: Podar hojas bajas para mejorar ventilación. Tutor (palito) si la planta crece alta.</p>
-    </div>
-
-    <div class="caja">
-      <h3>Rábano</h3>
-      <p>Luz: Sol pleno.
-
-Riego: Frecuente y constante, si no, se ponen picantes o fibrosos.
-
-Suelo: Suelto, arenoso y fértil.
-
-Mantenimiento: Crecen rápido (3 a 4 semanas). Revisar y cosechar pronto para que no se endurezcan.
-</p>
-    </div>
-
-    <div class="caja">
-      <h3>Tomate</h3>
-      <p>Luz: Sol pleno (mínimo 6 h).
-        Riego: Regular, mejor por goteo o al pie de la planta. Evitar mojar hojas.
-
-Suelo: Rico en nutrientes, aireado.
-
-Mantenimiento: Necesita tutorado. Eliminar brotes laterales (“chupones”). Asociar con albahaca ayuda a repeler plagas.</p>
-    </div>
-
-    <div class="caja">
-      <h3>Cebolla</h3>
-      <p>Luz: 6 h de sol.
-
-Riego: Moderado, evitando exceso.
-
-Suelo: Ligero y suelto, no arcilloso.
-
-Mantenimiento: No necesita mucho cuidado, solo limpieza de malezas. No cubrir demasiado el bulbo.
-</p>
-    </div>
-
-    <div class="caja">
-      <h3>Lechuga</h3>
-      <p>Luz: Prefiere sol suave o semisombra (4–6 h). No resiste calor extremo.
-
-Riego: Frecuente y ligero, mantener el suelo siempre húmedo pero sin encharcar.
-
-Suelo: Suelto, fresco y con abundante materia orgánica.
-
-Mantenimiento:
-
-Sembrar en hileras o macetas anchas.</p>
-    </div>
-
-    <div class="caja">
-      <h3>Cilantro</h3>
-      <p>Luz: Prefiere sol suave o semisombra.
-
-Riego: Regular, no dejar secar mucho la tierra.
-
-Suelo: Ligero, con materia orgánica.
-
-Mantenimiento: Cosechar hojas tiernas con frecuencia para estimular rebrote. No dejar florecer si quieres más hojas.
-</p>
-    </div>
-
-    <div class="caja">
-      <h3>Calabacín</h3>
-      <p>Luz: Mucho sol (6 a 8 h diarias).
-
-Riego: Regular y profundo, mantener humedad constante en el suelo. Evitar mojar hojas y flores.
-
-Suelo: Rico en nutrientes, bien drenado y mullido.
-
-Mantenimiento:
-
-Dejar espacio amplio (se extiende bastante).
-
-Colocar acolchado (paja, hojas secas) para conservar humedad y evitar hongos.
-
-Retirar hojas viejas o dañadas para mejorar ventilación.
-
-Cosechar frutos tiernos (15 a 20 cm) para estimular producción continua.</p>
-    </div>
-
-    <div class="caja">
-      <h3>Manzanilla</h3>
-      <p>Luz: Sol pleno o semisombra ligera.
-
-Riego: Moderado, tolera sequía ligera, evitar exceso de agua.
-
-Suelo: Ligero y arenoso.
-
-Mantenimiento: No exige mucho, solo controlar maleza alrededor. Cosechar flores cuando están abiertas.</p>
-    </div>
-
-    <div class="caja">
-      <h3>Remolacha</h3>
-      <p>Luz: 4 a 6 h de sol.
-
-Riego: Constante, mantiene la tierra húmeda.
-
-Suelo: Suelto, profundo y con compost.
-
-Mantenimiento: Aporcar (echar tierra al tallo) para favorecer el crecimiento del bulbo.
-</p>
-    </div>
-
-    <div class="caja">
-      <h3>Uchuva</h3>
-      <p>Luz: Sol pleno.
-
-Riego: Frecuente, pero sin encharcar.
-
-Suelo: Bien drenado y fértil.
-
-Mantenimiento: Crece como arbustico, podar para controlar tamaño y estimular frutos. Proteger de vientos fuertes.</p>
-    </div>
-
-  </div>
-</section>
- </section>
- 
- <section id="cultivo hidroponico" class="text-center main-a">
-  <h2 class="titulo-seccion">cultivo hidroponico</h2> 
-  <div class="caja-contenedor">
-
-    <div class="caja">
-      <h3>Cultivo hidropónico</h3>
-      <p>El riego hidropónico suministra agua y nutrientes directamente a las raíces sin usar tierra. Funciona con circuitos cerrados que recirculan el agua con minerales, evitando desperdicios y garantizando un crecimiento uniforme. Este sistema ahorra hasta un 90% de agua y puede automatizarse con sensores o temporizadores. Es una técnica eficiente y sostenible, ideal para huertas escolares porque integra tecnología, biología y cuidado ambiental.</p>
-    </div>
-
-  </div>
-    <p></p>
-  </section>
-    <section id="quienes somos" class="text-center main-a">
-   
-      <div class="caja">
-      <h3>Quienes somos</h3>
-<p>Somos un equipo de trabajo de la I.E San Antonio De Prado de grado 10</p>
-
-<div class="cajas-contenedor">
-  <div class="caja">
-    <h3>Mariangel Bedoya Mesa</h3>
-    <p>3148873191</p>
-  </div>
-
-  <div class="caja">
-    <h3>Julian Barroso Perez </h3>
-    <p>3244701552</p>
-  </div>
-
-  <div class="caja">
-    <h3>Valentina Uribe Valencia </h3>
-    <p>3161597843</p>
-  </div>
+<div class="barra"><div class="progreso" style="width:65%"></div></div>
 </div>
 
-    <p></p>
-   </div>
-  </section>
-  
+<div class="card">
+<h3>Tomate</h3>
+
+<div class="barra"><div class="progreso" style="width:95%"></div></div>
+</div>
+
+<div class="card">
+<h3>Lechuga</h3>
+
+<div class="barra"><div class="progreso" style="width:15%"></div></div>
+</div>
+
+<div class="card">
+<h3>Rabano
+</h3>
+
+<div class="barra"><div class="progreso" style="width:95%"></div></div>
+</div>
+
+<div class="card">
+<h3>Cilantro</h3>
+
+<div class="barra"><div class="progreso" style="width:15%"></div></div>
+</div>
+<div class="card">
+<h3>Calabacin</h3>
+
+<div class="barra"><div class="progreso" style="width:65%"></div></div>
+</div>
+
+</div>
+
+</section>
 </body>
 </html>
