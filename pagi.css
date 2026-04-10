@@ -11,16 +11,26 @@ padding:20px;
 background:white;
 }
 
+.central{
+    font-size: 20px;
+    font-weight: 300;
+    text-align: center;
+    display:inline-block;
+    margin: 10px;
+}
+
+
 nav a{
 margin: 10px;
 text-decoration:none;
-color:#121212;
+color:#000000;
 text-align: center;
 }
 
 .hero{
-padding: 80px;
+padding:60px;
 background:#e9f5ec;
+
 }
 
 
@@ -28,6 +38,28 @@ background:#e9f5ec;
 .verde{
 color: green;
 font-weight: bold;
+}
+
+.boton button{
+background-color: green; 
+  color: white; 
+  border: none;
+  padding: 10px 20px;
+  margin: 20px;
+  border-radius: 10px;
+
+
+  
+}
+
+.boton button:hover {
+  background-color: rgb(2, 71, 2);
+}
+
+
+.inventario{
+   padding: 20px
+     
 }
 
 .cards{
@@ -54,4 +86,11 @@ border-radius:10px;
 background:green;
 height:8px;
 border-radius:10px;
+}
+
+footer {
+    background:#dff8e5;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
 }
